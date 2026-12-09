@@ -7,7 +7,8 @@
 {% for movie in movies %}
 <meta property="og:url" content="https://4allmovie.com/movie-detail/{{movie.id}}/{{movie.slug}}" />
 <meta property="og:title" content="{{movie.title}}">
-<meta property="og:description" content="{{movie.description|truncatewords:20}}">
+<meta property="og:description" content="title: {{movie.title}} movie description: {{movie.description|truncatewords:20}} movie genres: {% for genre in movie.genres.all %} {{genre.genre_choice|title}} {% endfor %} movie release date: {{movie.release_date}} movie running time: {{movie.running_time}} mm movie quality: {{movie.qulity}} movie pg: {{movie.pg}} movie director: {{movie.director}} movie studios: {% for studio in movie.studio.all %} {{studio.name}} {% endfor %} movie actors: {% for actor in movie.actors.all %} {{actor.first_name}} {{actor.last_name}} {% endfor %}">
+{% endfor %}
 <meta property="og:image" content="{{movie.poster.url}}">
 {% endfor %}
 {% endblock %}
