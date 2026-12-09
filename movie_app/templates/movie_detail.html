@@ -8,8 +8,7 @@
 <meta property="og:url" content="https://4allmovie.com/movie-detail/{{movie.id}}/{{movie.slug}}" />
 <meta property="og:title" content="{{movie.title}}">
 {% for genre in movie.genres.all %}
-<meta property="og:description" content="title: {{movie.title}}, genres: {{genre.genre_choice|title}}, release date: {{movie.release_date}}, running time: {{movie.running_time}}">
-{% endfor %}
+<meta property="og:description" content="title: {{movie.title}}, genres: {{genre.genre_choice|title}}, release date: {{movie.release_date}}">
 {% endfor %}
 <meta property="og:image" content="{{movie.poster.url}}">
 {% endfor %}
